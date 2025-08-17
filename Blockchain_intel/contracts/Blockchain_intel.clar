@@ -149,7 +149,6 @@
         (ok current-id)
     )
 )
-
 ;; Transfer IP ownership
 (define-public (transfer-ip (ip-id uint) (new-owner principal))
     (let 
