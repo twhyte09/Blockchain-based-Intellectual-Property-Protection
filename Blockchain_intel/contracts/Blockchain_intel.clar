@@ -262,7 +262,6 @@
         (ok true)
     )
 )
-
 ;; Deactivate IP (mark as inactive)
 (define-public (deactivate-ip (ip-id uint))
     (let 
