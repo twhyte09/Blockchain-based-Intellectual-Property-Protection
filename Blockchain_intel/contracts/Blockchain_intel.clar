@@ -322,7 +322,6 @@
         false
     )
 )
-
 ;; Get payment history for a licensee
 (define-read-only (get-payment-info (ip-id uint) (licensee principal))
     (map-get? license-payments { ip-id: ip-id, licensee: licensee })
