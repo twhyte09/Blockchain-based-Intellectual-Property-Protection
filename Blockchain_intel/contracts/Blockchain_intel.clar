@@ -378,7 +378,6 @@
         (ok true)
     )
 )
-
 ;; Batch update timestamp (admin function for time management)
 (define-public (admin-set-timestamp (new-timestamp uint))
     (begin
