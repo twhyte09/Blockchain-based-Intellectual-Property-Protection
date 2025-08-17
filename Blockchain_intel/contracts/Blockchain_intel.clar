@@ -326,7 +326,6 @@
 (define-read-only (get-payment-info (ip-id uint) (licensee principal))
     (map-get? license-payments { ip-id: ip-id, licensee: licensee })
 )
-
 ;; Get current registration fee
 (define-read-only (get-registration-fee)
     (var-get registration-fee)
