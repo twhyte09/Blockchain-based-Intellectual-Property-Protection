@@ -173,7 +173,6 @@
         (ok true)
     )
 )
-
 ;; Create license for IP
 (define-public (create-license (ip-id uint)
                               (licensee principal)
