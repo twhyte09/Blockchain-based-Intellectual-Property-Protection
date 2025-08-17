@@ -353,7 +353,6 @@
 )
 
 ;; Administrative functions (only contract owner)
-
 ;; Update registration fee
 (define-public (update-registration-fee (new-fee uint))
     (begin
