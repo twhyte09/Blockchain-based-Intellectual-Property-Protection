@@ -290,7 +290,6 @@
 )
 
 ;; Read-only functions
-
 ;; Get IP information
 (define-read-only (get-ip-info (ip-id uint))
     (map-get? intellectual-properties ip-id)
