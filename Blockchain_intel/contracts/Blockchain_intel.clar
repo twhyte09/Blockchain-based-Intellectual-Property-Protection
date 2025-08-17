@@ -304,7 +304,6 @@
 (define-read-only (get-license-info (license-id uint))
     (map-get? ip-licenses license-id)
 )
-
 ;; Verify IP authenticity by hash
 (define-read-only (verify-ip-hash (ip-id uint) (content-hash (buff 32)))
     (match (map-get? intellectual-properties ip-id)
