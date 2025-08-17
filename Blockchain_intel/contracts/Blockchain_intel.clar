@@ -219,7 +219,6 @@
         (ok license-id)
     )
 )
-
 ;; Pay royalty for licensed IP
 (define-public (pay-royalty (ip-id uint) (amount uint))
     (let 
